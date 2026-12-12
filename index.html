@@ -1,5 +1,3 @@
-# Maksim-Hevenson-
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -14,16 +12,19 @@
 <meta name="author" content="MAKSIM HEVENSON">
 
 <meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="icon" type="image/png" href="assets/maksim-hevenson-logo.png">
 
 <meta property="og:type" content="profile">
 <meta property="og:title" content="Maksim Hevenson | Maria Gill — Artist Profile">
 <meta property="og:description" content="Artist biography, music production, creative identity and multidisciplinary professional portfolio.">
 <meta property="og:site_name" content="MAKSIM HEVENSON">
 <meta property="og:locale" content="en_US">
+<meta property="og:image" content="assets/maksim-hevenson-logo.png">
 
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Maksim Hevenson — Artist Portfolio">
 <meta name="twitter:description" content="Independent artist, music producer and multidisciplinary creative project.">
+<meta name="twitter:image" content="assets/maksim-hevenson-logo.png">
 
 <!-- Add verified canonical URL and public image URL when available. -->
 
@@ -154,11 +155,35 @@ body {
 }
 
 .artist-header {
-  padding: 50px 25px;
+  padding: 30px 25px 20px;
   text-align: center;
   background: #171717;
   color: #ffffff;
   border-bottom: 4px solid #b49a67;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.artist-brand {
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.artist-brand img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 50%;
 }
 
 .artist-header h1 {
@@ -177,6 +202,11 @@ body {
   font-size: 13px;
   letter-spacing: 2px;
   text-transform: uppercase;
+}
+
+a:focus-visible {
+  outline: 3px solid #c89c50;
+  outline-offset: 3px;
 }
 
 .artist-layout {
@@ -279,13 +309,14 @@ footer {
 
 <header class="artist-header">
 
-<h1>MAKSIM HEVENSON</h1>
-
-<p>MARIA GILL</p>
-
-<p class="artist-subtitle">
-Artist Biography · Creative Identity · Professional Portfolio
-</p>
+<figure class="artist-brand">
+  <img src="assets/maksim-hevenson-logo.png"
+       alt="Maksim Hevenson and Maria Gill"
+       width="1254"
+       height="1254">
+</figure>
+<h1 class="sr-only">Maksim Hevenson — Artist Biography and Professional Portfolio</h1>
+<p class="artist-subtitle">Artist Biography · Creative Identity · Professional Portfolio</p>
 
 </header>
 
