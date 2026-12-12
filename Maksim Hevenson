@@ -1,0 +1,723 @@
+# Maksim-Hevenson-
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Maksim Hevenson | Maria Gill — Artist Biography & Professional Portfolio</title>
+
+<meta name="description" content="Maksim Hevenson (Максим Хевенсон), associated with Maria Gill. Independent recording artist, music producer, creative director and multidisciplinary creative professional.">
+
+<meta name="author" content="MAKSIM HEVENSON">
+
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Maksim Hevenson | Maria Gill — Artist Profile">
+<meta property="og:description" content="Artist biography, music production, creative identity and multidisciplinary professional portfolio.">
+<meta property="og:site_name" content="MAKSIM HEVENSON">
+<meta property="og:locale" content="en_US">
+
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Maksim Hevenson — Artist Portfolio">
+<meta name="twitter:description" content="Independent artist, music producer and multidisciplinary creative project.">
+
+<!-- Add verified canonical URL and public image URL when available. -->
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfilePage",
+      "@id": "#artist-profile",
+      "name": "Maksim Hevenson — Artist Biography and Professional Portfolio",
+      "description": "Artist-provided biography and multidisciplinary creative portfolio.",
+      "inLanguage": "en",
+      "mainEntity": {
+        "@id": "#maksim-hevenson"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "#maksim-hevenson",
+      "name": "Maksim Hevenson",
+      "alternateName": [
+        "Максим Хевенсон",
+        "Maria Gill",
+        "Мария Гилл"
+      ],
+      "description": "Independent recording artist, songwriter, music producer, creative director and multidisciplinary digital creator.",
+      "jobTitle": [
+        "Recording Artist",
+        "Music Producer",
+        "Songwriter",
+        "Creative Director",
+        "Photographer",
+        "Video Producer",
+        "Digital Content Creator"
+      ],
+      "brand": {
+        "@id": "#creative-brand"
+      },
+      "hasOccupation": [
+        {
+          "@type": "Occupation",
+          "name": "Recording Artist"
+        },
+        {
+          "@type": "Occupation",
+          "name": "Music Producer"
+        },
+        {
+          "@type": "Occupation",
+          "name": "Songwriter"
+        },
+        {
+          "@type": "Occupation",
+          "name": "Creative Director"
+        },
+        {
+          "@type": "Occupation",
+          "name": "Digital Content Creator"
+        }
+      ],
+      "knowsAbout": [
+        "Music Composition",
+        "Songwriting",
+        "Vocal Performance",
+        "Sound Recording",
+        "Music Production",
+        "Digital Music Distribution",
+        "Photography",
+        "Visual Arts",
+        "Audiovisual Production",
+        "Video Editing",
+        "Creative Direction",
+        "Visual Storytelling",
+        "Digital Publishing",
+        "Editorial Writing",
+        "Content Creation",
+        "Audience Research",
+        "Data Interpretation",
+        "Search Engine Optimization",
+        "Digital Marketing",
+        "Brand Development",
+        "Creative Project Management",
+        "Independent Music Label Management"
+      ],
+      "mainEntityOfPage": {
+        "@id": "#artist-profile"
+      }
+    },
+    {
+      "@type": "Brand",
+      "@id": "#creative-brand",
+      "name": "MAKSIM HEVENSON",
+      "alternateName": "Максим Хевенсон",
+      "description": "Independent creative brand encompassing music, visual arts, audiovisual production and digital media."
+    }
+  ]
+}
+</script>
+
+<style>
+
+:root {
+  --background: #f7f7f5;
+  --surface: #ffffff;
+  --text: #202124;
+  --muted: #62666d;
+  --border: #dedede;
+  --accent: #806438;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--background);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.75;
+}
+
+.artist-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 30px;
+}
+
+.artist-header {
+  padding: 50px 25px;
+  text-align: center;
+  background: #171717;
+  color: #ffffff;
+  border-bottom: 4px solid #b49a67;
+}
+
+.artist-header h1 {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: clamp(30px, 5vw, 52px);
+  letter-spacing: 3px;
+}
+
+.artist-header p {
+  margin: 12px 0;
+  color: #dedede;
+}
+
+.artist-subtitle {
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.artist-layout {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 30px;
+  align-items: start;
+  margin-top: 30px;
+}
+
+.artist-content,
+.artist-infobox {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  padding: 25px;
+}
+
+.artist-infobox h2 {
+  text-align: center;
+  font-family: Georgia, serif;
+  font-size: 23px;
+}
+
+h2 {
+  font-family: Georgia, serif;
+  font-weight: normal;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 10px;
+  margin-top: 30px;
+}
+
+h3 {
+  font-size: 17px;
+  color: var(--accent);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+th, td {
+  padding: 12px 8px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid var(--border);
+}
+
+th {
+  width: 38%;
+  font-weight: 600;
+}
+
+.artist-note {
+  font-size: 13px;
+  color: var(--muted);
+  border-left: 3px solid var(--accent);
+  padding-left: 15px;
+}
+
+a {
+  color: #245b91;
+}
+
+footer {
+  text-align: center;
+  padding: 30px 15px;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+@media (max-width: 760px) {
+
+  .artist-page {
+    padding: 12px;
+  }
+
+  .artist-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .artist-infobox {
+    grid-row: 1;
+  }
+
+  .artist-content {
+    padding: 18px;
+  }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="artist-page">
+
+<header class="artist-header">
+
+<h1>MAKSIM HEVENSON</h1>
+
+<p>MARIA GILL</p>
+
+<p class="artist-subtitle">
+Artist Biography · Creative Identity · Professional Portfolio
+</p>
+
+</header>
+
+<main class="artist-layout">
+
+<article class="artist-content">
+
+<section id="biography">
+
+<h2>Biography</h2>
+
+<p>
+<strong>Maksim Hevenson</strong>
+(Russian: Максим Хевенсон), associated with the name
+<strong>Maria Gill</strong> (Мария Гилл), is described
+in the artist's professional portfolio as an independent
+recording artist, songwriter, music producer,
+creative director and multidisciplinary digital creator.
+</p>
+
+<p>
+The MAKSIM HEVENSON creative project encompasses
+music composition, vocal performance, sound recording,
+photography, audiovisual production, digital media
+and independent creative brand development.
+</p>
+
+<p>
+The project brings together musical production,
+visual expression, digital communication,
+creative management and independent artistic activity.
+</p>
+
+</section>
+
+<section id="music-career">
+
+<h2>Musical Career</h2>
+
+<p>
+The artist's reported musical activities include
+songwriting, composition, vocal performance,
+sound recording, music production,
+release planning and digital music distribution.
+</p>
+
+<ul>
+<li>Music composition and songwriting</li>
+<li>Vocal performance</li>
+<li>Sound recording</li>
+<li>Music production</li>
+<li>Creative direction</li>
+<li>Independent release planning</li>
+<li>Digital music distribution</li>
+<li>Music label development</li>
+</ul>
+
+</section>
+
+<section id="professional-portfolio">
+
+<h2>Professional Portfolio</h2>
+
+<h3>Music and Entertainment</h3>
+
+<ul>
+<li>Recording Artist</li>
+<li>Vocal Performer</li>
+<li>Songwriter</li>
+<li>Composer</li>
+<li>Music Producer</li>
+</ul>
+
+<h3>Photography and Visual Arts</h3>
+
+<ul>
+<li>Photography</li>
+<li>Visual Content Creation</li>
+<li>Creative Direction</li>
+<li>Visual Storytelling</li>
+<li>Artistic Identity Development</li>
+</ul>
+
+<h3>Audiovisual Production</h3>
+
+<ul>
+<li>Video Production</li>
+<li>Video Editing</li>
+<li>Multimedia Production</li>
+<li>Audiovisual Storytelling</li>
+<li>Creative Production Planning</li>
+</ul>
+
+<h3>Media and Communication</h3>
+
+<ul>
+<li>Digital Content Creation</li>
+<li>Blogging</li>
+<li>Digital Publishing</li>
+<li>Editorial Writing</li>
+<li>Storytelling and Scripting</li>
+<li>Public Communication</li>
+</ul>
+
+<h3>Analytics and Digital Marketing</h3>
+
+<ul>
+<li>Audience Research</li>
+<li>Statistical Data Interpretation</li>
+<li>Search Engine Optimization (SEO)</li>
+<li>Digital Marketing</li>
+<li>Search Visibility Analysis</li>
+<li>Brand Positioning</li>
+</ul>
+
+<h3>Creative Business and Management</h3>
+
+<ul>
+<li>Brand Development</li>
+<li>Creative Project Management</li>
+<li>Independent Music Label Management</li>
+<li>Creative Strategy</li>
+<li>Project Representation</li>
+<li>Product Concept Development</li>
+</ul>
+
+</section>
+
+<section id="education">
+
+<h2>Education and Professional Development</h2>
+
+<p>
+The artist's portfolio describes self-directed learning,
+practical creative experience, independent research
+and continuous professional development in music,
+media, visual arts, digital technologies,
+analytics and creative business management.
+</p>
+
+<p>
+No independently accredited academic degrees
+or professional certifications are asserted
+in this profile.
+</p>
+
+</section>
+
+<section id="brand">
+
+<h2>MAKSIM HEVENSON — Creative Brand</h2>
+
+<p>
+MAKSIM HEVENSON is the name of an independent
+multidisciplinary creative project associated
+with Maria Gill.
+</p>
+
+<table>
+<tr>
+<th>Brand name</th>
+<td>MAKSIM HEVENSON</td>
+</tr>
+<tr>
+<th>Project type</th>
+<td>Independent creative project</td>
+</tr>
+<tr>
+<th>Primary field</th>
+<td>Music and entertainment</td>
+</tr>
+<tr>
+<th>Additional fields</th>
+<td>Visual arts, digital media and creative production</td>
+</tr>
+<tr>
+<th>Creative direction</th>
+<td>Music, artistic expression and multidisciplinary media</td>
+</tr>
+</table>
+
+<h3>Project Mission</h3>
+
+<p>
+To develop an independent creative identity through
+music, visual arts, digital communication,
+original artistic production and multidisciplinary
+creative development.
+</p>
+
+</section>
+
+<section id="discography">
+
+<h2>Discography</h2>
+
+<p>
+The discography section is reserved for documented
+musical releases and corresponding publication data.
+</p>
+
+<!--
+Add verified release information here:
+
+Release title
+Release type
+Release date
+Artist credit
+Record label
+ISRC
+UPC or EAN
+Official release URL
+MusicBrainz release identifier
+
+Do not add unverified releases or invented identifiers.
+-->
+
+</section>
+
+<section id="recognition">
+
+<h2>Professional Recognition</h2>
+
+<p>
+Independent reviews, awards, chart achievements,
+media coverage and professional distinctions
+may be included when supported by reliable
+published documentation.
+</p>
+
+</section>
+
+<section id="classification">
+
+<h2>Creative Industry Classification</h2>
+
+<ul>
+<li>Music and Entertainment</li>
+<li>Arts and Culture</li>
+<li>Music Production</li>
+<li>Photography and Visual Arts</li>
+<li>Audiovisual Production</li>
+<li>Media and Communications</li>
+<li>Digital Publishing</li>
+<li>Creative Industries</li>
+<li>Digital Marketing and Analytics</li>
+<li>Brand and Project Development</li>
+</ul>
+
+</section>
+
+<section id="identifiers">
+
+<h2>Digital Identity and Authority Control</h2>
+
+<p>
+Verified identifiers from established music
+and knowledge databases may be added to connect
+the artist's public profiles and documented works.
+</p>
+
+<!--
+Insert verified identifiers when available:
+
+Wikidata QID
+MusicBrainz MBID
+Spotify Artist ID
+Apple Music Artist ID
+YouTube Channel ID
+Discogs Artist ID
+AllMusic Artist ID
+ISNI
+IPI
+Official Website URL
+
+Add corresponding sameAs URLs to the Person
+entity in the JSON-LD section.
+-->
+
+</section>
+
+<section id="references">
+
+<h2>Sources and References</h2>
+
+<p>
+Primary information source:
+artist-provided professional biography
+and creative portfolio.
+</p>
+
+<p>
+Independent publications and verified music
+database references should be added when available.
+</p>
+
+<!--
+Add genuine references with:
+Author
+Publication title
+Publisher
+Publication date
+Source URL
+Access date
+-->
+
+</section>
+
+<section id="declaration">
+
+<h2>Editorial and Professional Declaration</h2>
+
+<p class="artist-note">
+This profile presents self-reported creative experience,
+professional activities and artistic competencies.
+It is an artist-provided portfolio and does not
+constitute independent academic accreditation,
+editorial endorsement, professional certification
+or third-party identity verification.
+</p>
+
+</section>
+
+</article>
+
+<aside class="artist-infobox">
+
+<h2>Maksim Hevenson</h2>
+
+<!--
+Insert an authorized public artist photograph:
+
+<figure>
+<img src="VERIFIED-IMAGE-URL"
+alt="Maksim Hevenson artist portrait"
+width="250"
+style="max-width:100%;height:auto;">
+<figcaption>Artist portrait</figcaption>
+</figure>
+-->
+
+<table>
+
+<tr>
+<th>Artist name</th>
+<td>Maksim Hevenson</td>
+</tr>
+
+<tr>
+<th>Russian name</th>
+<td>Максим Хевенсон</td>
+</tr>
+
+<tr>
+<th>Associated name</th>
+<td>Maria Gill</td>
+</tr>
+
+<tr>
+<th>Alternative spelling</th>
+<td>Мария Гилл</td>
+</tr>
+
+<tr>
+<th>Entity type</th>
+<td>Individual artist</td>
+</tr>
+
+<tr>
+<th>Occupation</th>
+<td>
+Recording artist, songwriter,
+music producer, creative director,
+photographer, video producer
+and digital content creator
+</td>
+</tr>
+
+<tr>
+<th>Instrument</th>
+<td>Vocals</td>
+</tr>
+
+<tr>
+<th>Creative brand</th>
+<td>MAKSIM HEVENSON</td>
+</tr>
+
+<tr>
+<th>Professional fields</th>
+<td>
+Music, visual arts,
+digital media and creative management
+</td>
+</tr>
+
+<tr>
+<th>Education</th>
+<td>
+Self-directed professional development
+</td>
+</tr>
+
+<tr>
+<th>Profile type</th>
+<td>Artist biography and creative portfolio</td>
+</tr>
+
+<tr>
+<th>Information source</th>
+<td>Artist-provided information</td>
+</tr>
+
+</table>
+
+</aside>
+
+</main>
+
+<footer>
+
+<strong>MAKSIM HEVENSON | MARIA GILL</strong>
+
+<p>
+Artist Biography · Creative Identity · Professional Portfolio
+</p>
+
+<p>2026 — Artist Profile Edition</p>
+
+</footer>
+
+</div>
+
+</body>
+</html>
